@@ -1,4 +1,4 @@
-# 0. Content
+## 0. Content
 
 1. [Requirements](#Requirements)
 2. [Installation](#Installation)
@@ -49,4 +49,4 @@ CPU  | 1 Cores
 Memory | 1GB RAM
 Swap | 2GB
 
-# 2. Installation
+## 2. Installation
