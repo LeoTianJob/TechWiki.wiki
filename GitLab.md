@@ -39,13 +39,13 @@ With adding swap space (at leaset 2 GB) on linux server, the machine with below 
 
 Hardware | Value
 ---- | ----
-CPU  | 1 Cores
+CPU  | 1 Core
 Memory | 1GB RAM
 Swap | 4GB
 
 Hardware | Value
 ---- | ----
-CPU  | 1 Cores
+CPU  | 1 Core
 Memory | 1GB RAM
 Swap | 2GB
 
