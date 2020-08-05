@@ -1,9 +1,9 @@
-# Content
+## Content
 
 1. [Requirements](#Requirements)
 2. [Installation](#Installation)
 
-# Requirements
+## Requirements
 
 The official hardware requirements is listed in [this page](https://docs.gitlab.com/ee/install/requirements.html), Please check this **`Requirement`** document before you install the gitlab.
 
@@ -49,4 +49,4 @@ CPU  | 1 Core
 Memory | 1GB RAM
 Swap | 2GB
 
-# Installation
+## Installation
