@@ -46,7 +46,7 @@ Swap | 4GB
 Hardware | Value
 ---- | ----
 CPU  | 1 Core
-Memory | 1GB RAM
+Memory | 2GB RAM
 Swap | 2GB
 
 ## Installation
