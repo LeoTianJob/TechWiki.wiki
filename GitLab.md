@@ -1,7 +1,7 @@
 ## Content
 
-1. [Requirements](#Requirements)
-2. [Installation](#Installation)
+* [Requirements](#Requirements)
+* [Installation](#Installation)
 
 ## Requirements
 
@@ -50,3 +50,17 @@ Memory | 2GB RAM
 Swap | 2GB
 
 ## Installation
+### Install and configure the necessary dependencies
+
+```bash
+sudo apt-get update
+sudo apt-get install -y curl openssh-server ca-certificates
+```
+
+Next, install `Postfix` to send notification emails. If you want to use another solution to send emails please skip this step and [configure an external SMTP server](https://docs.gitlab.com/omnibus/settings/smtp.html) after GitLab has been installed.
+
+```bash
+sudo apt-get install -y postfix
+```
+
+During Postfix installation a configuration screen may appear. Select `Internet Site` and press enter. Use your server's external DNS for `mail name` and press enter. If additional screens appear, continue to press enter to accept the defaults.
