@@ -50,7 +50,7 @@ Memory | 2GB RAM
 Swap | 2GB
 
 ## Installation
-### Install and configure the necessary dependencies
+### 1. Install and configure the necessary dependencies
 
 ```bash
 sudo apt-get update
@@ -64,3 +64,14 @@ sudo apt-get install -y postfix
 ```
 
 During Postfix installation a configuration screen may appear. Select `Internet Site` and press enter. Use your server's external DNS for `mail name` and press enter. If additional screens appear, continue to press enter to accept the defaults.
+
+*TODO*:
+- [ ] Solve how to config postfix. Based on the current postfix configuration during above description, the postfix cannot send email to the registered users.
+
+### 2. Add the GitLab package repository and install the package
+
+Add the GitLab package repository
+
+```bash
+curl https://packages.gitlab.com/install/repositories/gitlab/gitlab-ee/script.deb.sh | sudo bash
+```
