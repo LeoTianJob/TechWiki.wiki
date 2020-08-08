@@ -75,3 +75,13 @@ Add the GitLab package repository
 ```bash
 curl https://packages.gitlab.com/install/repositories/gitlab/gitlab-ee/script.deb.sh | sudo bash
 ```
+
+Next, install the GitLab package. Change `https://gitlab.example.com` to the URL at which you want to access your GitLab instance. Installation will automatically configure and start GitLab at that URL.
+
+For `https://` URLs GitLab will automatically request a certificate with **Let's Encrypt**, which requires inbound HTTP access and a valid hostname. You can also use your own certificate or just use `http://`.
+
+```bash
+sudo EXTERNAL_URL="https://gitlab.example.com" apt-get install gitlab-ee
+```
+
+*Reference* 
