@@ -50,12 +50,19 @@ Memory | 2GB RAM
 Swap | 2GB
 
 ## Installation
+
+OS: *Ubuntu 16.04LTS 18.04LTS 20.04LTS*
+
 ### 1. Install and configure the necessary dependencies
+
+**STEP 1**
 
 ```bash
 sudo apt-get update
 sudo apt-get install -y curl openssh-server ca-certificates
 ```
+
+**STEP 2**
 
 Next, install `Postfix` to send notification emails. If you want to use another solution to send emails please skip this step and [configure an external SMTP server](https://docs.gitlab.com/omnibus/settings/smtp.html) after GitLab has been installed.
 
@@ -70,11 +77,43 @@ During Postfix installation a configuration screen may appear. Select `Internet 
 
 ### 2. Add the GitLab package repository and install the package
 
+**STEP 1**
+
 Add the GitLab package repository
 
 ```bash
 curl https://packages.gitlab.com/install/repositories/gitlab/gitlab-ee/script.deb.sh | sudo bash
 ```
+
+*__NOTE: Mainland Server Installation__* 
+
+For the server in the mainland China, it is better to change the gitlab official repository to  tsinghua gitlab repository, otherwise, it will be very slow to download the gitlab. 
+
+```bash
+sudo vim /etc/apt/sources.list.d/gitlab_gitlab-ce.list
+```
+Replace or comment the below lines
+
+```
+deb https://packages.gitlab.com/gitlab/gitlab-ee/ubuntu/ bionic main
+deb-src https://packages.gitlab.com/gitlab/gitlab-ee/ubuntu/ bionic main
+```
+
+to
+
+```
+deb https://mirrors.tuna.tsinghua.edu.cn/gitlab-ce/ubuntu bionic main
+
+deb-src https://mirrors.tuna.tsinghua.edu.cn/gitlab-ce/ubuntu bionic main
+```
+
+Then, excute
+
+```bash
+sudo apt-get update
+```
+
+**STEP 2**
 
 Next, install the GitLab package. Change `https://gitlab.example.com` to the URL at which you want to access your GitLab instance. Installation will automatically configure and start GitLab at that URL.
 
@@ -84,4 +123,10 @@ For `https://` URLs GitLab will automatically request a certificate with **Let's
 sudo EXTERNAL_URL="https://gitlab.example.com" apt-get install gitlab-ee
 ```
 
-*Reference* 
+*Reference* [How to assign a domain name to a server]()
+
+### 3. Browse to the hostname and login 
+
+On your first visit, you'll be redirected to a password reset screen. Provide the password for the initial administrator account and you will be redirected back to the login screen. Use the default account's username `root` to login.
+
+See our [documentation for detailed instructions on installing and configuration](https://docs.gitlab.com/omnibus/README.html#installation-and-configuration-using-omnibus-package).
