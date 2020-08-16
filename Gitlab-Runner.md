@@ -95,3 +95,13 @@ docker
 Please enter the Docker image (eg. ruby:2.6):
 alpine:latest
 ```
+
+8. If the runner is registered successfully, it will show you the below message.
+
+```
+Runner registered successfully. Feel free to start it, but if it's running already the config should be automatically reloaded!
+```
+
+You can also go to the **Admin Area**, Click **Overview > Runner** to check the configured shared runner.
+
+
