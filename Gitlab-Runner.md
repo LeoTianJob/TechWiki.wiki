@@ -1,3 +1,68 @@
 # Install Shared Runner on Ubuntu
 
 *Reference:* [Install GitLab Runner manually on GNU/Linux](https://docs.gitlab.com/runner/install/linux-manually.html)
+
+
+## Download
+
+To download the appropriate package for your system:
+
+1. Find the latest file name and options at https://gitlab-runner-downloads.s3.amazonaws.com/latest/index.html
+
+2. Choose a version and download a binary, as described in the documentation for [downloading any other tagged releases](https://docs.gitlab.com/runner/install/bleeding-edge.html#download-any-other-tagged-release) for bleeding edge GitLab Runner releases.
+
+For Debian or Ubuntu
+
+```bash
+curl -LJO https://gitlab-runner-downloads.s3.amazonaws.com/latest/deb/gitlab-runner_<arch>.deb
+```
+
+For my example: 
+
+```bash
+curl -LJO https://gitlab-runner-downloads.s3.amazonaws.com/latest/deb/gitlab-runner_amd64.deb
+```
+
+## Install
+
+### Install the package for your system as follows:
+
+For Debian or Ubuntu
+
+```bash
+sudo dpkg -i gitlab-runner_<arch>.deb
+```
+
+For my example
+
+```bash
+sudo dpkg -i gitlab-runner_amd64.deb
+```
+
+### Register the Runner
+
+1. Run the following command: 
+
+```bash
+sudo gitlab-runner register
+```
+
+2. Enter your GitLab instance URL:
+
+```bash
+Please enter the gitlab-ci coordinator URL (e.g. https://gitlab.com )
+https://gitlab.com
+```
+
+3. Enter the token you obtained to register the Runner:
+
+```bash
+Please enter the gitlab-ci token for this runner
+xxx
+```
+
+The information of above step 2 & 3 can be found in the **Admin Area** of gitlab.
+
+* Login gitlab as administrator and click the Admin Area icon on the top. 
+* Go to **Overview** section and Click **Runner**.
+* You can find the information on the right.
