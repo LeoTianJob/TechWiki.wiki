@@ -66,3 +66,11 @@ The information of above step 2 & 3 can be found in the **Admin Area** of gitlab
 * Login gitlab as administrator and click the Admin Area icon on the top. 
 * Go to **Overview** section and Click **Runner**.
 * You can find the information on the right.
+![image](https://user-images.githubusercontent.com/17267466/90331860-82526280-dfea-11ea-9051-a096133fc496.png)
+
+4. Enter a description for the Runner, you can change this later in GitLab’s UI:
+
+```bash
+Please enter the gitlab-ci description for this runner
+[hostname] my-runner
+```
