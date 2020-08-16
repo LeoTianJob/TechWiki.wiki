@@ -106,3 +106,12 @@ You can also go to the **Admin Area**, Click **Overview > Runner** to check the 
 
 ![image](https://user-images.githubusercontent.com/17267466/90332057-47512e80-dfec-11ea-9ed4-57225dd3cae9.png)
 
+## Update
+
+Download the latest package for your system then upgrade as follows:
+
+For Debian or Ubuntu:
+
+```bash
+dpkg -i gitlab-runner_<arch>.deb
+```
