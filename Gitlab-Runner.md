@@ -104,4 +104,5 @@ Runner registered successfully. Feel free to start it, but if it's running alrea
 
 You can also go to the **Admin Area**, Click **Overview > Runner** to check the configured shared runner.
 
+![image](https://user-images.githubusercontent.com/17267466/90332057-47512e80-dfec-11ea-9ed4-57225dd3cae9.png)
 
