@@ -17,6 +17,9 @@ keytool -export -rfc -alias upload -file upload_certificate.pem -keystore keysto
 ```
 
 ## Set Sign In Config
+
+Reference: https://reactnative.dev/docs/signed-apk-android
+
 1. Place the `keystore.jks` file under the `android/app` directory in your project folder
 2. Edit the file `~/.gradle/gradle.properties` or `android/gradle.properties`, and add the following (replace ***** with the correct keystore password, alias and key password),
 
