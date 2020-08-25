@@ -1,1 +1,1 @@
-A Customer footer
+Gitlab CI/CD Document
