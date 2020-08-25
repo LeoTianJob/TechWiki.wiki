@@ -130,3 +130,10 @@ sudo EXTERNAL_URL="https://gitlab.example.com" apt-get install gitlab-ee
 On your first visit, you'll be redirected to a password reset screen. Provide the password for the initial administrator account and you will be redirected back to the login screen. Use the default account's username `root` to login.
 
 See our [documentation for detailed instructions on installing and configuration](https://docs.gitlab.com/omnibus/README.html#installation-and-configuration-using-omnibus-package).
+
+# What is NEXT?
+
+After installing the Gitlab, we need to config CI/CD on the Gitlab.
+
+1. [Install Docker on the server](https://github.com/LeoTianJob/TechWiki/wiki/Docker-Installation)
+2. [Install gitlab runner on the server](https://github.com/LeoTianJob/TechWiki/wiki/Gitlab-Runner)
