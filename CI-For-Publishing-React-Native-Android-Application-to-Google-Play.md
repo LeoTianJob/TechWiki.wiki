@@ -59,3 +59,19 @@ android {
 ## Upload first version of android app to Google Play
 
 Open Android Studio and Click **Build > Generate Signed Bundle/APK...**
+
+
+## Setup Google PlayStore Service Account
+
+1. First, Open the Google Play Console
+2. Select the Settings tab
+3. Expand the Developer account option
+4. Select API access option. Please be aware that this page could take a few minutes to load.
+5. Click **Create Service Account**. This will open a pop-up.
+6. Click **Google API Console** in the pop-up. This will open a new tab in your browser.
+7. Click Create service account. This will open a pop-up. Set Service account name as you wish, Select Role: Owner, and select KeyType: JSON
+8. Click Create. A file named “Google Play Android Developer-XXXXXXXXXX.json” will start to download. Save this JSON file. Depending on your browser settings, the file may start to download automatically or ask you for permission to start the download.
+9. Close the pop-up. You’ll see the new service account created. You can close this tab now.
+10. Switch back to the pop-up you left open at step 5. Now click Done.
+11. Under the section Service Accounts → Permissions, click Grant access.
+12. You’ll be redirected to the Users & Permissions page. The new service account should now be listed here.
