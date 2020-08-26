@@ -2,7 +2,7 @@
 
 _Full Document Reference_: [Install Docker Engine on Ubuntu](https://docs.docker.com/engine/install/ubuntu/)
 
-## Set up the Repository
+## Set up the Repository (for first time installation)
 
 1. Update the apt package index and install packages to allow apt to use a repository over HTTPS:
 
@@ -75,3 +75,23 @@ This command downloads a test image and runs it in a container. When the contain
 
 
 Docker Engine is installed and running. The `docker` group is created but no users are added to it. You need to use `sudo` to run Docker commands. Continue to Linux postinstall to allow non-privileged users to run Docker commands and for other optional configuration steps.
+
+## Upgrade Docker Engine
+
+To upgrade Docker Engine, first run `sudo apt-get update`, then follow the installation instructions, choosing the new version you want to install.
+
+## Uninstall Docker Engine
+
+1. Uninstall the Docker Engine, CLI, and Containerd packages:
+
+```bash
+sudo apt-get purge docker-ce docker-ce-cli containerd.io
+```
+
+2. Images, containers, volumes, or customized configuration files on your host are not automatically removed. To delete all images, containers, and volumes:
+
+```bash
+sudo rm -rf /var/lib/docker
+```
+
+You must delete any edited configuration files manually.
