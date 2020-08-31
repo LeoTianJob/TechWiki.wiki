@@ -85,11 +85,11 @@ Open Android Studio and Click **Build > Generate Signed Bundle/APK...**
 
 7. Click **Create service account**. This will open a pop-up.
 
-![image](https://user-images.githubusercontent.com/17267466/91706370-e4959080-ebb0-11ea-986f-39b3478c1732.png)
+![image](https://user-images.githubusercontent.com/17267466/91708457-ed3b9600-ebb3-11ea-8b62-249a35d3abc4.png)
 
-8. Set **Service account name** and click **Create**.
+8. Set **Service account name** and click **CREATE**.
 
-![image](https://user-images.githubusercontent.com/17267466/91706839-887f3c00-ebb1-11ea-8cd1-731e4ea4bef7.png)
+![image](https://user-images.githubusercontent.com/17267466/91708635-2c69e700-ebb4-11ea-919d-bc6b04a4171e.png)
 
 9. **Set a role** as **owner** in the next page and click **CONTINUE**
 
@@ -103,6 +103,22 @@ Open Android Studio and Click **Build > Generate Signed Bundle/APK...**
 
 ![image](https://user-images.githubusercontent.com/17267466/91708227-9c2ba200-ebb3-11ea-98fb-f3429f5895f0.png)
 
-10. Switch back to the pop-up you left open at step 5. Now click Done.
-11. Under the section Service Accounts → Permissions, click Grant access.
+12. In the service account page, click **ADD KEY** and select **Create new key**
+
+![image](https://user-images.githubusercontent.com/17267466/91708986-b0bc6a00-ebb4-11ea-881b-99e5f677d7bc.png)
+
+13. Choose **JSON** in the pop-up and **CREATE**. Download created **JSON** file and save it to your machine.
+
+![image](https://user-images.githubusercontent.com/17267466/91710459-e1050800-ebb6-11ea-92c6-5ab083dab172.png)
+
+14. Switch back to **Google Play Console** and now Click **Done**
+
+![image](https://user-images.githubusercontent.com/17267466/91710820-74d6d400-ebb7-11ea-9e22-427288447409.png)
+
+15. You will see the account that you created in the **Google API Console**. Click **GRANT ACCESS**.
+
+![image](https://user-images.githubusercontent.com/17267466/91711053-d39c4d80-ebb7-11ea-9a6a-1f5e6912f0ee.png)
+
 12. You’ll be redirected to the Users & Permissions page. The new service account should now be listed here.
+
+![image](https://user-images.githubusercontent.com/17267466/91711171-0b0afa00-ebb8-11ea-859e-5d74b85bb8d2.png)
