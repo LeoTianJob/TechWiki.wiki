@@ -136,3 +136,21 @@ project/android/app/build/outputs/bundle/release
 12. You’ll be redirected to the Users & Permissions page. The new service account should now be listed here.
 
 ![image](https://user-images.githubusercontent.com/17267466/91711171-0b0afa00-ebb8-11ea-859e-5d74b85bb8d2.png)
+
+13. Give your service account permissions to publish apps on your behalf
+
+   * Copypaste the service account email (you can find it in the JSON credentials)
+   * Don't touch the roles
+   * Specify which apps the service account should have access to.
+
+![image](https://user-images.githubusercontent.com/17267466/91826174-ce9ad500-ec6f-11ea-8228-badba4984afc.png)
+
+14. Run `./gradlew bootstrap` or some other GPP task to validate your setup
+
+15. Now that you've successfully created the connection between GCP and Google Play, you can remove the Project Owner persmissions.
+
+   * Go to your IAM Settings
+   * Search for the service account you created
+   * Click the edit icon (found at the end of the row)
+   * In the permission selection panel that opens, click the trash icon to remove the owner role
+   * Click Save
