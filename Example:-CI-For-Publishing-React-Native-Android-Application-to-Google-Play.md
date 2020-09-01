@@ -60,6 +60,20 @@ android {
 
 Open Android Studio and Click **Build > Generate Signed Bundle/APK...**
 
+**Or**
+
+Go to your project folder and run:
+
+```
+cd android
+./gradlew bundleRelease
+```
+
+The `.aab` file will be listed in 
+
+```
+project/android/app/build/outputs/bundle/release 
+```
 
 ## Setup Google PlayStore Service Account
 
