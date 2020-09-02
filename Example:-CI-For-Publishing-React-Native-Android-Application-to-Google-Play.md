@@ -75,7 +75,13 @@ The `.aab` file will be listed in
 project/android/app/build/outputs/bundle/release 
 ```
 
+Go to Google Play and click `App Release` and upload your `app-release.aab`
+
+![image](https://user-images.githubusercontent.com/17267466/91942612-cdc87880-ed2d-11ea-9590-01e9ae47cb67.png)
+
 ## Setup Google PlayStore Service Account
+
+### Setup Google Service Account
 
 1. First, Open the Google Play Console
 
@@ -154,3 +160,37 @@ project/android/app/build/outputs/bundle/release
    * Click the edit icon (found at the end of the row)
    * In the permission selection panel that opens, click the trash icon to remove the owner role
    * Click Save
+
+## Setup Gradle Play Publisher in the project
+
+Open the project level **build.gradle (not app/build.gradle)** file and set the classpath `com.github.triplet.gradle:play-publisher:2.8.0`
+
+```
+buildscript {
+    ...
+    dependencies {
+        classpath('com.android.tools.build:gradle:4.0.1')
+        classpath('com.github.triplet.gradle:play-publisher:2.8.0')
+        // NOTE: Do not place your application dependencies here; they belong
+        // in the individual module build.gradle files
+    }
+}
+
+allprojects {
+    repositories {
+        mavenLocal()
+        maven {
+            // All of React Native (JS, Obj-C sources, Android binaries) is installed from npm
+            url("$rootDir/../node_modules/react-native/android")
+        }
+        maven {
+            // Android JSC is installed from npm
+            url("$rootDir/../node_modules/jsc-android/dist")
+        }
+
+        google()
+        jcenter()
+        maven { url 'https://www.jitpack.io' }
+    }
+}
+```
