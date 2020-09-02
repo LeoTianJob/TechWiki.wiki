@@ -194,3 +194,9 @@ allprojects {
     }
 }
 ```
+
+Now open **build.gradle(app/build.gradle)** file and add below line at the top of the file
+
+```
+apply plugin: 'com.github.triplet.play'
+```
