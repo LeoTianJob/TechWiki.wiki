@@ -1,1 +1,3 @@
 [Integrating MySQL Database and JPA](https://medium.com/better-programming/building-a-spring-boot-rest-api-part-iii-integrating-mysql-database-and-jpa-81391404046a)
+
+[Hibernate JPA N+1 Query Problem](https://www.cnblogs.com/ealenxie/p/9800818.html)
