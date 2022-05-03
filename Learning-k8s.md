@@ -1,4 +1,4 @@
-# K8S Interview Questions
+# Learning k8s
 
 1.  What is a Pod?
 
